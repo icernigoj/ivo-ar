@@ -12,9 +12,15 @@ export const DATA = {
   summary:
     `👨‍💻 **Fullstack developer & tech lead** with **12+ years** building web and mobile applications that people actually use.
 
-I enjoy working with diverse tech stacks - **React/React Native**, **Node.js**, **NestJS**, **Next.js** and **PHP/Symfony**. What really drives me is creating end-to-end solutions from scratch, with a strong focus on product design and working closely with clients to understand their needs.
+I enjoy working with diverse tech stacks like **React/React Native**, **Node.js**, **NestJS**, **Next.js** and **PHP/Symfony**. Lately I've been going deep on **AI integrations**: high-performance **computer vision pipelines** on CondorVision, and **LLM-powered analysis** of official bulletins on Indicadores Argentina. What really drives me is **shipping end-to-end solutions from scratch**, whether building my own products or partnering closely with clients to understand their needs.
 
-🔧 **Recently, I've been working on some interesting challenges:**
+🚀 **Right now, I'm focused on building my own products:**
+
+- **Co-founding [CondorVision](https://condorvision.tech)**: AI-powered visual quality control for manufacturing lines. High-performance computer vision pipelines that run 24/7, turning raw camera feeds into automated defect detection and real-time production KPIs.
+
+- **Building [Indicadores Argentina](https://indicadores.ar)**: a platform that decodes Argentina's official bulletins and consolidates the economic indicators (blue dollar, inflation, country risk, UVA calculators) that every Argentine actually needs to read the country.
+
+🔧 **In parallel, I've been tech-leading client teams on some interesting challenges:**
 
 - At **LCL**, I'm tech lead on a team building a complex KYB/KYC platform from scratch for one of France's major banks - orchestrating 15+ integrations with compliance databases (Banque de France, Pappers, World-Check) while ensuring code quality and regulatory compliance in a highly demanding environment.
 
@@ -106,6 +112,29 @@ I'm always curious about new technologies, but I believe the best solutions come
   hackathons: [],
   work: [
     {
+      company: "CondorVision",
+      href: "https://condorvision.tech",
+      badges: ["Co-Founder"],
+      location: "Argentina / France",
+      title: "CTO - Co-Founder",
+      logoUrl: "/condorvision.png",
+      start: "2024",
+      end: "Current",
+      description:
+        "**Co-founded and built from scratch** an AI-powered visual quality control platform for manufacturing production lines.\n\n**Led the technical development** of:\n\n - **High-performance computer vision pipelines** processing live camera feeds for real-time defect detection (24/7 operation, low-latency inference)\n - **Automated AI inference layer** running on the edge next to the cameras and syncing with cloud or on-prem servers\n - **Automated quality control workflows** that flag and reject defective products without human intervention\n - **Real-time KPI dashboard** (productivity, scrap rate, throughput) used on the shop floor\n - Architecture that **scales from 1 to 100+ production lines** per customer",
+      skills: [
+        "Computer Vision",
+        "AI/ML",
+        "Real-time Inference",
+        "Edge Computing",
+        "High Performance",
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
+        "AWS",
+      ],
+    },
+    {
       company: "LCL - Theodo",
       href: "https://www.lcl.fr/",
       badges: ["Freelance"],
@@ -146,29 +175,6 @@ I'm always curious about new technologies, but I believe the best solutions come
         "Azure",
         "Project Management",
         "Team Leadership",
-      ],
-    },
-    {
-      company: "Greenny",
-      href: "#",
-      badges: ["Co-Founder"],
-      location: "France",
-      title: "CTO - Full Stack Developer",
-      logoUrl: "/greenny.webp",
-      start: "June 2023",
-      end: "February 2024",
-      description:
-        "**Co-founded and developed from scratch** a SaaS solution for companies to measure, reduce, and compensate their CO2 footprint.\n\n**Led the technical development** of:\n\n - AI-powered backoffice with nextjs\n - Employee-facing mobile application\n - Backend with nodejs\n - AWS infrastructure",
-      skills: [
-        "Next.js",
-        "Node.js",
-        "React Native",
-        "AWS",
-        "TypeScript",
-        "PostgreSQL",
-        "Docker",
-        "CI/CD",
-        "AI Integration",
       ],
     },
     {
@@ -355,6 +361,56 @@ I'm always curious about new technologies, but I believe the best solutions come
     },
   ],
   projects: [
+    {
+      title: "CondorVision",
+      href: "https://condorvision.tech",
+      dates: "2024 - Present",
+      active: true,
+      description:
+        "AI-powered **automated quality control** for manufacturing production lines. The system runs **24/7** detecting defects, verifying products and optimizing production metrics in real time.\n\n**Key capabilities**:\n\n- **High-performance computer vision pipelines** with low-latency inference on live camera feeds\n- **Automated AI defect detection** and product rejection without human intervention\n- Real-time KPI dashboard (productivity, scrap rate, throughput)\n- Edge computing on the line + cloud or on-premise deployment\n- Scales from 1 to 100+ production lines",
+      technologies: [
+        "Computer Vision",
+        "AI/ML",
+        "Real-time Inference",
+        "Edge Computing",
+        "High Performance",
+        "Next.js",
+        "Node.js",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://condorvision.tech",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/condorvision.png",
+      video: "",
+    },
+    {
+      title: "Indicadores Argentina",
+      href: "https://indicadores.ar",
+      dates: "2024 - Present",
+      active: true,
+      description:
+        "A platform that **decodes Argentina's bureaucracy** and turns official data into something citizens can actually use.\n\n**What it tracks**:\n\n- Official bulletins (national, Buenos Aires province, CABA)\n- Real-time indicators: **blue dollar**, country risk, inflation\n- Economic calculators: dollar conversions, fixed-term deposits, **UVA credits**\n- Public works and tender monitoring\n- Impact-rated articles (positive / neutral / negative)",
+      technologies: [
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
+        "Web Scraping",
+        "SEO",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://indicadores.ar",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/indicadores.png",
+      video: "",
+    },
     {
       title: "Greenny",
       href: "#",

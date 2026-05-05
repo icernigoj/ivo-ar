@@ -6,7 +6,7 @@ import { DATA } from "@/data/resume";
 export const dynamic = "force-static";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = `${DATA.name} — Fullstack Developer & Tech Lead`;
+export const alt = `${DATA.name} — Tech Lead & CTO`;
 
 async function loadInter(weight: 400 | 600 | 800) {
   const url = `https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.16/files/inter-latin-${weight}-normal.woff`;
@@ -133,7 +133,7 @@ export default async function Image() {
                 lineHeight: 1.2,
               }}
             >
-              Fullstack Developer & Tech Lead
+              Tech Lead & CTO
             </div>
             <div
               style={{

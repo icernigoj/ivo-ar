@@ -8,9 +8,9 @@ export const DATA = {
   location: "Paris, France",
   locationLink: "https://www.google.com/maps/place/Paris",
   CVLink: "/cv.pdf",
-  description: "Passionate fullstack developer, entrepreneur and pianist.",
+  description: "Passionate tech lead, entrepreneur and pianist.",
   summary:
-    `👨‍💻 **Fullstack developer & tech lead** with **12+ years** building web and mobile applications that people actually use.
+    `👨‍💻 **Tech Lead & CTO** with **12+ years** building web and mobile applications that people actually use.
 
 I enjoy working with diverse tech stacks like **React/React Native**, **Node.js**, **NestJS**, **Next.js** and **PHP/Symfony**. Lately I've been going deep on **AI integrations**: high-performance **computer vision pipelines** on CondorVision, and **LLM-powered analysis** of official bulletins on Indicadores Argentina. What really drives me is **shipping end-to-end solutions from scratch**, whether building my own products or partnering closely with clients to understand their needs.
 

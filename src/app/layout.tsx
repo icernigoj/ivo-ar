@@ -47,6 +47,16 @@ export const metadata: Metadata = {
     google: "",
     yandex: "",
   },
+  authors: [{ name: DATA.name, url: DATA.url }],
+  creator: DATA.name,
+  publisher: DATA.name,
+  alternates: {
+    canonical: DATA.url,
+  },
+  other: {
+    "msapplication-TileColor": "#0a0a0a",
+    "msapplication-TileImage": "/mstile-150x150.png",
+  },
 };
 
 export default function RootLayout({

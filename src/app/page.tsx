@@ -22,7 +22,7 @@ export default function Page() {
             name: DATA.name,
             url: DATA.url,
             image: `${DATA.url}${DATA.avatarUrl}`,
-            jobTitle: "Fullstack Developer & Tech Lead",
+            jobTitle: "Tech Lead & CTO",
             description: DATA.description,
             sameAs: [
               DATA.contact.social.LinkedIn.url,
@@ -32,8 +32,8 @@ export default function Page() {
             knowsLanguage: DATA.languages.map((l) => l.name),
             worksFor: {
               "@type": "Organization",
-              name: "COLAS",
-              url: "https://www.colas.com/",
+              name: "CondorVision",
+              url: "https://condorvision.tech",
             },
             alumniOf: {
               "@type": "EducationalOrganization",

@@ -16,6 +16,8 @@ I enjoy working with diverse tech stacks like **React/React Native**, **Node.js*
 
 🚀 **Right now, I'm focused on building my own products:**
 
+- **Founding [BAUI](https://baui.ar)**: applied AI, automation and custom software for companies, from Buenos Aires. The same kind of systems I build for my own products (document reading, computer vision, agents and data pipelines), built for other companies.
+
 - **Co-founding [CondorVision](https://condorvision.tech)**: AI-powered visual quality control for manufacturing lines. High-performance computer vision pipelines that run 24/7, turning raw camera feeds into automated defect detection and real-time production KPIs.
 
 - **Building [Indicadores Argentina](https://indicadores.ar)**: a platform that decodes Argentina's official bulletins and consolidates the economic indicators (blue dollar, inflation, country risk, UVA calculators) that every Argentine actually needs to read the country.
@@ -361,6 +363,32 @@ I'm always curious about new technologies, but I believe the best solutions come
     },
   ],
   projects: [
+    {
+      title: "BAUI",
+      href: "https://baui.ar",
+      dates: "2026 - Present",
+      active: true,
+      description:
+        "A studio for **applied AI, automation and custom software**, based in Buenos Aires and working in Spanish, English and French.\n\n**What we build**:\n\n- **Document reading**: invoices, contracts and scans read field by field, with doubtful cases flagged for a person\n- **Computer vision** on cameras, processed on site\n- **AI agents** that query company data through MCP and APIs\n- Internal systems, portals, integrations and dashboards that hold it all together",
+      technologies: [
+        "LLMs",
+        "AI Agents",
+        "MCP",
+        "Computer Vision",
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://baui.ar",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/baui.png",
+      video: "",
+    },
     {
       title: "CondorVision",
       href: "https://condorvision.tech",

@@ -1,59 +1,18 @@
-"use client";
-
-import { AnimatePresence, motion, useInView, Variants, UseInViewOptions } from "framer-motion";
-import { useRef } from "react";
+import { cn } from "@/lib/utils";
 
 interface BlurFadeProps {
   children: React.ReactNode;
   className?: string;
-  variant?: {
-    hidden: { y: number };
-    visible: { y: number };
-  };
-  duration?: number;
   delay?: number;
-  yOffset?: number;
-  inView?: boolean;
-  blur?: string;
 }
-const BlurFade = ({
-  children,
-  className,
-  variant,
-  duration = 0.4,
-  delay = 0,
-  yOffset = 6,
-  inView = false,
-  blur = "6px",
-}: BlurFadeProps) => {
-  const ref = useRef(null);
-  // eslint-disable-next-line
-  const inViewResult = useInView(ref, { once: true });
-  const isInView = !inView || inViewResult;
-  const defaultVariants: Variants = {
-    hidden: { y: yOffset, opacity: 0, filter: `blur(${blur})` },
-    visible: { y: -yOffset, opacity: 1, filter: `blur(0px)` },
-  };
-  const combinedVariants = variant || defaultVariants;
-  return (
-    <AnimatePresence>
-      <motion.div
-        ref={ref}
-        initial="hidden"
-        animate={isInView ? "visible" : "hidden"}
-        exit="hidden"
-        variants={combinedVariants}
-        transition={{
-          delay: 0.04 + delay,
-          duration,
-          ease: "easeOut",
-        }}
-        className={className}
-      >
-        {children}
-      </motion.div>
-    </AnimatePresence>
-  );
-};
+
+const BlurFade = ({ children, className, delay = 0 }: BlurFadeProps) => (
+  <div
+    className={cn("blur-fade", className)}
+    style={{ animationDelay: `${delay}s` }}
+  >
+    {children}
+  </div>
+);
 
 export default BlurFade;

@@ -8,71 +8,37 @@ export const DATA = {
   location: "Paris, France",
   locationLink: "https://www.google.com/maps/place/Paris",
   CVLink: "/cv.pdf",
-  description: "Passionate tech lead, entrepreneur and pianist.",
+  description: "Tech lead, founder and pianist. I take products from an empty repository to real users.",
   summary:
-    `👨‍💻 **Tech Lead & CTO** with **12+ years** building web and mobile applications that people actually use.
+    `**Tech Lead & CTO** with **12+ years** across front end, back end and architecture. I lead teams and I still write the code, mostly in **TypeScript**, **React**, **Next.js** and **Node.js**.
 
-I enjoy working with diverse tech stacks like **React/React Native**, **Node.js**, **NestJS**, **Next.js** and **PHP/Symfony**. Lately I've been going deep on **AI integrations**: high-performance **computer vision pipelines** on CondorVision, and **LLM-powered analysis** of official bulletins on Indicadores Argentina. What really drives me is **shipping end-to-end solutions from scratch**, whether building my own products or partnering closely with clients to understand their needs.
+**With clients**
 
-🚀 **Right now, I'm focused on building my own products:**
+- **LCL**: tech lead of the team building the KYB/KYC platform of one of France's largest retail banks, from scratch.
+- **Before that**: Colas, Didomi, Bouygues Immobilier and Dashlane.
 
-- **Founding [BAUI](https://baui.ar)**: applied AI, automation and custom software for companies, from Buenos Aires. The same kind of systems I build for my own products (document reading, computer vision, agents and data pipelines), built for other companies.
+**My own products**
 
-- **Co-founding [CondorVision](https://condorvision.tech)**: AI-powered visual quality control for manufacturing lines. High-performance computer vision pipelines that run 24/7, turning raw camera feeds into automated defect detection and real-time production KPIs.
-
-- **Building [Indicadores Argentina](https://indicadores.ar)**: a platform that decodes Argentina's official bulletins and consolidates the economic indicators (blue dollar, inflation, country risk, UVA calculators) that every Argentine actually needs to read the country.
-
-🔧 **In parallel, I've been tech-leading client teams on some interesting challenges:**
-
-- At **LCL**, I'm tech lead on a team building a complex KYB/KYC platform from scratch for one of France's major banks - orchestrating 15+ integrations with compliance databases (Banque de France, Pappers, World-Check) while ensuring code quality and regulatory compliance in a highly demanding environment.
-
-- At **Colas**, I had the opportunity to be tech lead on a team maintaining 5 different operational applications - from supply chain management to public-facing construction site tracking. It taught me a lot about juggling multiple priorities and keeping critical systems running smoothly.
-
-- Created the entire tech infrastructure for **FlyLooping**, a travel startup where users can book multi-city European tours with optimized flight combinations.
-
-I'm always curious about new technologies, but I believe the best solutions come from understanding user needs first, then choosing the right tools for the job. I try to keep things pragmatic and team-oriented, focusing on delivering solutions that actually work for the people who use them.`,
+- **[Indicadores Argentina](https://indicadores.ar)**: company intelligence for Argentina, with 1.3M company profiles, an API and an MCP server for AI agents.
+- **[CondorVision](https://condorvision.tech)**: computer vision that inspects parts on factory lines and rejects defects in real time.
+- **[BAUI](https://baui.ar)**: a studio that builds applied AI, automation and custom software for other companies.`,
   avatarUrl: "/ivan_cernigoj.jpg",
   skills: [
     {
-      category: "Programming Languages",
-      items: [
-        "Javascript/Typescript",
-        "PHP",
-        "Swift",
-        "Objective C",
-        "Java",
-        "Python",
-        "C",
-        "Shell Script",
-      ],
+      category: "Front end",
+      items: ["TypeScript", "React", "Next.js", "React Native", "Tailwind CSS"],
     },
     {
-      category: "Frameworks & Libraries",
-      items: ["Node.js", "React", "React Native", "Next.js", "NestJS", "Symfony", "GraphQL", "Tailwind CSS"],
+      category: "Back end & data",
+      items: ["Node.js", "NestJS", "GraphQL", "PostgreSQL", "Kafka", "RabbitMQ", "Elasticsearch", "Python", "PHP/Symfony"],
     },
     {
-      category: "Cloud & DevOps",
-      items: [
-        "Amazon Web Services (AWS)",
-        "S3",
-        "Lambda / Serverless",
-        "Microsoft Azure",
-        "Docker",
-        "Linux",
-        "Terraform",
-        "GitLab",
-        "GitHub Actions",
-        "Fastlane",
-        "Git",
-      ],
+      category: "AI",
+      items: ["LLM pipelines and evaluation", "MCP", "AI coding agents", "Real-time computer vision"],
     },
     {
-      category: "Databases",
-      items: ["PostgreSQL", "MySQL", "DynamoDB", "Redis", "SAP HANA"],
-    },
-    {
-      category: "Other Technologies",
-      items: ["Kafka", "RabbitMQ", "WebSockets", "SSE", "Microservices", "LLMs", "Sentry", "Dynatrace", "SEO", "Stripe", "PayPal", "Web Scraping", "Elasticsearch"],
+      category: "Infrastructure",
+      items: ["AWS", "Azure", "Google Cloud", "Docker", "Terraform", "GitHub Actions", "GitLab CI"],
     },
   ],
   navbar: [
@@ -83,17 +49,16 @@ I'm always curious about new technologies, but I believe the best solutions come
   ],
   contact: {
     email: "ivancerni@gmail.com",
-    tel: "+33 07 66 60 24 11",
     social: {
       GitHub: {
         name: "GitHub",
-        url: "https://dub.sh/ivo-github",
+        url: "https://github.com/icernigoj",
         icon: Icons.github,
         navbar: true,
       },
       LinkedIn: {
         name: "LinkedIn",
-        url: "https://dub.sh/ivo-linkedin",
+        url: "https://www.linkedin.com/in/ivan-cernigoj",
         icon: Icons.linkedin,
         navbar: true,
       },
@@ -113,6 +78,40 @@ I'm always curious about new technologies, but I believe the best solutions come
   },
   hackathons: [],
   work: [
+    {
+      company: "LCL - Theodo",
+      href: "https://www.lcl.fr/",
+      badges: ["Freelance"],
+      location: "France",
+      title: "Tech Lead",
+      logoUrl: "/lcl.png",
+      start: "February 2025",
+      end: "Current",
+      description:
+        "Tech lead on a team building a comprehensive **KYB/KYC process from scratch** for one of France's major retail banks.\n\n**Key achievements**:\n\n - Architected a **NestJS hexagonal architecture** ensuring maintainability and testability\n - Orchestrated **15+ integrations** with screening services and compliance databases including **Banque de France**, **Pappers**, **World-Check**, and LCL's internal banking systems\n - Established **code quality as a priority**: comprehensive test coverage, CI/CD pipelines, code reviews, and technical documentation\n - Led technical conception and architecture proposals in a highly regulated banking environment\n - Ensured **regulatory compliance** with French banking standards and AML/KYC requirements",
+      skills: [
+        "Node.js",
+        "NestJS",
+        "AWS",
+        "React Native",
+        "GitLab CI",
+        "Kafka",
+        "PostgreSQL",
+      ],
+    },
+    {
+      company: "Indicadores Argentina",
+      href: "https://indicadores.ar",
+      badges: [],
+      location: "Argentina / France",
+      title: "Founder",
+      logoUrl: "/indicadores.png",
+      start: "2025",
+      end: "Current",
+      description:
+        "**Self-serve company intelligence platform** for Argentina, with 1.3M company profiles built from public records.\n\n - Designed and built the whole product: Next.js front end, subscriptions and checkout, back end, data and infrastructure\n - **LLMs in production** that turn public documents into structured data every day\n - Public **REST API** and an **MCP server** for AI agents",
+      skills: ["TypeScript", "Next.js", "Node.js", "PostgreSQL", "Python", "LLMs", "MCP"],
+    },
     {
       company: "CondorVision",
       href: "https://condorvision.tech",
@@ -134,27 +133,6 @@ I'm always curious about new technologies, but I believe the best solutions come
         "Node.js",
         "PostgreSQL",
         "AWS",
-      ],
-    },
-    {
-      company: "LCL - Theodo",
-      href: "https://www.lcl.fr/",
-      badges: ["Freelance"],
-      location: "France",
-      title: "Tech Lead",
-      logoUrl: "/lcl.png",
-      start: "March 2025",
-      end: "Current",
-      description:
-        "Tech lead on a team building a comprehensive **KYB/KYC process from scratch** for one of France's major retail banks.\n\n**Key achievements**:\n\n - Architected a **NestJS hexagonal architecture** ensuring maintainability and testability\n - Orchestrated **15+ integrations** with screening services and compliance databases including **Banque de France**, **Pappers**, **World-Check**, and LCL's internal banking systems\n - Established **code quality as a priority**: comprehensive test coverage, CI/CD pipelines, code reviews, and technical documentation\n - Led technical conception and architecture proposals in a highly regulated banking environment\n - Ensured **regulatory compliance** with French banking standards and AML/KYC requirements",
-      skills: [
-        "Node.js",
-        "NestJS",
-        "AWS",
-        "React Native",
-        "GitLab CI",
-        "Kafka",
-        "PostgreSQL",
       ],
     },
     {
@@ -189,11 +167,11 @@ I'm always curious about new technologies, but I believe the best solutions come
       start: "June 2022",
       end: "June 2023",
       description:
-        "**Responsible for designing, developing and maintaining** the CMP module in an agile environment.\n\n**Worked on both**:\n\n - Front-end backoffice (React)\n - Back-end (nodejs, Feather.js with PostgreSQL)\n\n**Key projects**:\n\n - Self-Service module\n - CMP Config Generator\n - New CMP Console frontend\n - Multi regulation support",
+        "**Responsible for designing, developing and maintaining** the CMP module in an agile environment.\n\n**Worked on both**:\n\n - Front-end backoffice (React)\n - Back-end (nodejs, Feathers.js with PostgreSQL)\n\n**Key projects**:\n\n - Self-Service module\n - CMP Config Generator\n - New CMP Console frontend\n - Multi regulation support",
       skills: [
         "React",
         "Node.js",
-        "Feather.js",
+        "Feathers.js",
         "PostgreSQL",
         "TypeScript",
         "Agile",
@@ -418,17 +396,11 @@ I'm always curious about new technologies, but I believe the best solutions come
     {
       title: "Indicadores Argentina",
       href: "https://indicadores.ar",
-      dates: "2024 - Present",
+      dates: "2025 - Present",
       active: true,
       description:
-        "A platform that **decodes Argentina's bureaucracy** and turns official data into something citizens can actually use.\n\n**What it tracks**:\n\n- Official bulletins (national, Buenos Aires province, CABA)\n- Real-time indicators: **blue dollar**, country risk, inflation\n- Economic calculators: dollar conversions, fixed-term deposits, **UVA credits**\n- Public works and tender monitoring\n- Impact-rated articles (positive / neutral / negative)",
-      technologies: [
-        "Next.js",
-        "Node.js",
-        "PostgreSQL",
-        "Web Scraping",
-        "SEO",
-      ],
+        "**Company intelligence for Argentina**, built on public records.\n\n**What it does**:\n\n- **1.3M company profiles**: directors, filings, public contracts and risk signals\n- Economic indicators and calculators: dollar, inflation, UVA credits\n- Alerts when something changes in a company you follow\n- **REST API** and an **MCP server** for AI agents",
+      technologies: ["TypeScript", "Next.js", "Node.js", "PostgreSQL", "LLMs", "MCP"],
       links: [
         {
           type: "Website",
@@ -453,23 +425,7 @@ I'm always curious about new technologies, but I believe the best solutions come
         "AWS",
         "AI integration",
       ],
-      links: [
-        {
-          type: "Website",
-          href: "https://greenny.io",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "iOS App",
-          href: "https://apps.apple.com/us/app/greenny/id6451487691",
-          icon: <Icons.iOS className="size-3" />,
-        },
-        {
-          type: "Android App",
-          href: "https://play.google.com/store/apps/details?id=com.greenny",
-          icon: <Icons.android className="size-3" />,
-        },
-      ],
+      links: [],
       image: "/greenny.webp",
       video: "",
       youtubeVideo: "https://www.youtube.com/watch?v=2kfXieH9fwI",
@@ -484,7 +440,7 @@ I'm always curious about new technologies, but I believe the best solutions come
       technologies: [
         "React",
         "Node.js",
-        "Feather.js",
+        "Feathers.js",
         "PostgreSQL",
         "TypeScript",
         "Elasticsearch",
@@ -502,15 +458,15 @@ I'm always curious about new technologies, but I believe the best solutions come
     {
       title: "Colas Project Management",
       href: "#",
-      dates: "2024 - Present",
-      active: true,
+      dates: "2024 - 2025",
+      active: false,
       description:
         "Led a team of developers to **maintain and evolve 5 key operational softwares**:\n\n - Management of material supply requests\n - Waste management requests\n - HR management\n - Internal communication\n - Community-facing application to follow construction sites in the neighborhood",
       technologies: [
         "React",
         "PHP Symfony",
         "Node.js",
-        "react-native",
+        "React Native",
         "Azure",
       ],
       links: [],
